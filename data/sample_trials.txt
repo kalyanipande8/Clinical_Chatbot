@@ -1,0 +1,14 @@
+Clinical Trial 001:
+Title: Efficacy and Safety of Drug X in Patients with Mild Hypertension.
+Summary: This study evaluates the impact of Drug X on blood pressure reduction. 
+Results: Patients showed a significant decrease in systolic blood pressure. Common side effects included mild headache and dizziness.
+
+Clinical Trial 002:
+Title: Long-term effects of Vaccine Y.
+Summary: A 5-year follow-up study on adolescents receiving Vaccine Y.
+Results: The vaccine demonstrated high efficacy with no serious adverse events reported.
+
+Clinical Trial 003:
+Title: Dietary Supplement Z for Cholesterol Management.
+Summary: Randomized control trial comparing Supplement Z with placebo.
+Results: Supplement Z showed a 15% reduction in LDL cholesterol levels after 6 months.
